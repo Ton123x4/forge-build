@@ -55,7 +55,7 @@ Forge also writes a `bootstrap.log` or build log to this directory while buildin
 
 | Property    | Description                                                                                       |
 | ----------- | ------------------------------------------------------------------------------------------------- |
-| `id`        | Identifies the package. This property is required.                                                |
+| `name`      | Identifies the package. This property is required.                                                |
 | `type`      | Defines the package type. See the package types above. The default is `executable`.               |
 | `target`    | Defines the output name. Forge automatically adds the appropriate extension for the package type. |
 | `output`    | Defines the exact output filename. No extension is added automatically.                           |
@@ -207,7 +207,7 @@ For example:
 {
     "dependencies": [
         {
-            "id": "SpookLibrary",
+            "name": "SpookLibrary",
             "includes": [ "include" ],
             "libpaths": [ "lib" ],
             "libraries": [ "SpookLib" ]
